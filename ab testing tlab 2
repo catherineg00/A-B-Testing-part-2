@@ -1,0 +1,23 @@
+## Context Setting
+Establish what was already done before this A/B test. What are some questions you can ask to get more information on what has already been measured, analyzed, or attempted? List them below...
+
+Before the A/B test we were able to gather the data given to us and open all of them in VSCODE in order to apply a function to pull out the clean heart rate data and remove any corrupted or unausable info on the text files. After cleaning the data we were able to find the range, median, maxiumum, minimum of the data sets. From there we took the calculations that our code provided us with and separated our code into different stages of completion: ingestion, cleaning, analysis, and output.  Some question I would ask to further measure and analyze the task at hand is: is there any more data sets to analyze? Has anyone else analyzed this data and do their findings match mine? Does the calculations I came to look reasonably aligned with the average numbers your clients produce? What end goal do you have in determining these calculations? 
+
+## Goal Alignment 
+Align with stakeholders on what success means before interpreting any numbers.
+What are you looking to gain
+
+Success means providing concrete calculations from the data sets that we were provided. It would mean taking the data filtering function and applying it to any future data sets. It would then require other functions to organize the data into different stages of analysis like cleaning and, igestioin, output. Ultimately, we are trying to take patient data and find patterns in the clients heart rate data in order to provide se stakeholders that want this data in order provide different methods to regulate hear rate to those who need it. They would also want to know which data sets resultedin specific calculations in order to find the patients with more severe health issues in order to contact them for their services and products. 
+
+## Define Over-performance 
+Consider what it would mean if the treatment dramatically exceeded expectations.
+Could a novelty effect explain the spike — meaning, would it fade after users get used to the change?
+Did the over-performance happen uniformly across all segments, or was it driven by one specific subgroup skewing the average?
+Did we measure the right thing, or did we optimize a metric that isn't truly connected to the business goal? 
+
+## Data Sourcing
+Reflect on what other data sources you can use to answer your stakeholders exploratory goals.
+What level of granularity do they actually need — individual records, daily aggregates, or high-level trends?
+Are there external benchmarks, industry datasets, or public health databases that could contextualize our internal numbers?
+If two data sources tell different stories, which one do I trust more and why?
+Were different sources collected under different conditions that make direct comparison misleading?
